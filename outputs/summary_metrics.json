@@ -1,0 +1,13 @@
+{
+  "total_trades": 211224,
+  "matched_sentiment_trades": 184263,
+  "overall_win_rate_pct": 41.12648183918494,
+  "overall_total_pnl": 10296958.943436,
+  "sentiment_classes": [
+    "Extreme Greed",
+    "Fear",
+    "Greed",
+    "Neutral",
+    "Unknown"
+  ]
+}

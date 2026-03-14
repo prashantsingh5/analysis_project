@@ -1,0 +1,16 @@
+# Python cache
+__pycache__/
+*.py[cod]
+
+# Virtual environments
+.venv/
+venv/
+env/
+
+# OS/editor
+.DS_Store
+Thumbs.db
+.vscode/
+
+# Large/generated analysis artifacts can be kept if desired; uncomment to ignore
+# outputs/merged_trades_with_sentiment.csv
